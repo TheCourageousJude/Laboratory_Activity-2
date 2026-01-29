@@ -1,0 +1,8 @@
+1. Explain the overall design of your program and justify why you chose this particular class structure and set of user-defined methods.
+	- The overall design is in a form of a Graphical User Interface, showing a mini-database that goes across different accounts with different save states. I chose this particular class structure as it revisits the File Handling structure (applied with GUI) in Python.
+
+2. Describe how user input is handled in your program and discuss the role of exception handling (try–except) in preventing incorrect or unexpected behavior.
+	- It is handled by filling up necessary information (at this case, only one per screen besides the main menu). The exceptions FileNotFound and ValueError are the most highlighted in the making of this mini-program as they are the most common errors that occur in making programs and mitigating them are vital to prevent the program from crashing due to intended/unintended input error/s made by the user.
+
+3. Identify one limitation of your current implementation and explain how it could be improved using additional OOP concepts or better error handling.
+	- It is only but a basic program that reintroduces File Handling and Data-storing mechanics integrated into the Graphical User Interface. It could be improved by exploring further options in the program that make various OOP situations encounter more often. For error handling, the tampering of the registration/login credentials should also be prevented.
